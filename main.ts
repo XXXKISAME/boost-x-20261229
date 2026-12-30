@@ -1,3 +1,4 @@
+// Entry (validated).
 // Validate the 1-4 quoted-post URLs in POSTS.json, then copy it to output.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
